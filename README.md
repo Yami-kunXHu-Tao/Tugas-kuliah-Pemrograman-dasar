@@ -14,7 +14,7 @@ Seluruh modul dari 5 anggota kelompok telah disintesis dan digabungkan ke dalam 
 | **Bagian 2** | Dhani | `struct Siswa` dan manajemen data siswa (tambah, validasi NIS unik, edit, hapus dengan konfirmasi) | `Dhani bagian 2.cpp` |
 | **Bagian 3** | Cheya | Perhitungan rata-rata memakai **pointer** (`Siswa *s`), penentuan grade, status kelulusan berdasarkan KKM, & daftar remedial per mapel | `Cheya Bagian 3.cpp` |
 | **Bagian 4** | Sabah | Statistik kelas memakai **rekursi** (rata-rata kelas, tertinggi, terendah, tertinggi per mapel), versi cadangan perulangan (`*Loop`), & ranking siswa (**bubble sort** manual) | `Sabah bagian 4.cpp` |
-| **Bagian 5** | Anggota 5 | File I/O (`data_siswa.txt`), pencetakan tabel manual tanpa `<iomanip>`, pencarian siswa (nama/NIS), & ekspor laporan bertanggal (`<ctime>`) ke `laporan_nilai.txt` | Dikerjakan & digabung di `Tugas_Jadi_kel8.cpp` |
+| **Bagian 5** | Reza | File I/O (`data_siswa.txt`), pencetakan tabel manual tanpa `<iomanip>`, pencarian siswa (nama/NIS), & ekspor laporan bertanggal (`<ctime>`) ke `laporan_nilai.txt` | Dikerjakan & digabung di `Tugas_Jadi_kel8.cpp` |
 
 ---
 
